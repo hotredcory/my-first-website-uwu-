@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f7f4ec">
-  <meta name="description" content="Cory's Christmas wish list: five favorite gifts, plus three more affordable ideas.">
+  <meta name="description" content="Cory's Christmas wish list: four favorite gifts, plus three more affordable ideas.">
   <title>Cory's Christmas Wish List</title>
   <style>
     :root {
@@ -613,7 +613,7 @@
         <p class="eyebrow">A little holiday wish list</p>
         <h1 id="page-title">Cory’s Christmas List</h1>
         <p class="family-note">If you get this gift, please contact the other family members so no one gets me the same thing :)</p>
-        <p class="intro-copy">Five gifts wait beneath the tree. Open a present or give it a shake.</p>
+        <p class="intro-copy">Four gifts wait beneath the tree. Open a present or give it a shake.</p>
         <div class="lights" aria-hidden="true"><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span><span class="light"></span></div>
       </section>
 
@@ -647,12 +647,12 @@
             <path d="M50 60q7 8 14 0" fill="none" stroke="#702d2d" stroke-width="2"/>
           </svg>
         </button>
-        <button id="mainGiftsBack" type="button" hidden>🎄 Back to the five main presents</button>
+        <button id="mainGiftsBack" type="button" hidden>🎄 Back to the four main presents</button>
       </div>
 
       <section class="wishlist-section" aria-labelledby="main-gifts-title">
-        <div class="section-head"><div><h2 id="main-gifts-title">Five presents under the tree</h2><p>Open a gift to see what’s inside. Shake one to hear what might be in it.</p></div></div>
-        <div class="present-track main-line" role="group" aria-label="Five wrapped Christmas presents">
+        <div class="section-head"><div><h2 id="main-gifts-title">Four presents under the tree</h2><p>Open a gift to see what’s inside. Shake one to hear what might be in it.</p></div></div>
+        <div class="present-track main-line" role="group" aria-label="Four wrapped Christmas presents">
           <article class="present-card main-present" data-present data-gift-name="ASUS Prime GeForce RTX 5060" data-sound="electronics">
             <div class="present-controls">
               <button class="present-open" type="button" aria-expanded="false" aria-controls="gift-asus-prime-geforce-rtx-5060" aria-label="Open present: ASUS Prime GeForce RTX 5060">
@@ -717,24 +717,8 @@
               <a class="shop-link" href="https://www.amazon.com/Legend-ZeldaTM-available-Nintendo-Switch-2/dp/B0HJ6F7L6T" target="_blank" rel="noopener noreferrer"><span>See Ocarina of Time for Switch 2</span><span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="present-card main-present" data-present data-gift-name="Kiwi Ears Cadenza II" data-sound="earbuds">
-            <div class="present-controls">
-              <button class="present-open" type="button" aria-expanded="false" aria-controls="gift-kiwi-ears-cadenza-ii" aria-label="Open present: Kiwi Ears Cadenza II">
-                <span class="gift-box" aria-hidden="true"><span class="gift-bow"><i></i><i></i><b></b></span><span class="gift-lid"></span><span class="gift-base"></span></span>
-                <span class="present-hint">Open present</span>
-              </button>
-              <button class="shake-gift" type="button" aria-label="Shake Kiwi Ears Cadenza II">
-                <span>Shake</span>
-              </button>
-            </div>
-            <div class="gift-content" id="gift-kiwi-ears-cadenza-ii" hidden>
-              <div class="product-art"><span class="gift-ribbon">For clearer audio</span><img src="/images/wishlist/kiwi-ears-cadenza-ii-cutout.png" alt="Kiwi Ears Cadenza II"></div>
-              <div class="gift-copy"><h3>Kiwi Ears Cadenza II</h3><p>I’d like crisper audio when I play guitar with headphones, and clearer in-game sounds for competitive esports.</p></div>
-              <a class="shop-link" href="https://www.amazon.com/Linsoul-Kiwi-Ears-Cadenza-Audiophiles/dp/B0GD5XQ96R?th=1" target="_blank" rel="noopener noreferrer"><span>See the Cadenza II earphones</span><span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
         </div>
-        <p class="scroll-hint">Swipe across to see all five presents.</p>
+        <p class="scroll-hint">Swipe across to see all four presents.</p>
       </section>
 
       <section class="budget-section" id="budgetSection" aria-labelledby="budget-gifts-title" hidden>
@@ -877,9 +861,9 @@
     budgetSection.hidden=!showingSmall;
     budgetToggle.hidden=showingSmall;
     mainGiftsBack.hidden=!showingSmall;
-    title.textContent=showingSmall?'Three smaller presents':'Five presents under the tree';
+    title.textContent=showingSmall?'Three smaller presents':'Four presents under the tree';
     description.textContent=showingSmall?'Three smaller surprises, wrapped in winter colors.':'Open a gift to see what’s inside. Shake one to hear what might be in it.';
-    introCopy.textContent=showingSmall?'Three smaller gifts wait beneath the tree. Open a present or give it a shake.':'Five gifts wait beneath the tree. Open a present or give it a shake.';
+    introCopy.textContent=showingSmall?'Three smaller gifts wait beneath the tree. Open a present or give it a shake.':'Four gifts wait beneath the tree. Open a present or give it a shake.';
     budgetToggle.setAttribute('aria-pressed',String(showingSmall));
     mainGiftsBack.setAttribute('aria-pressed',String(!showingSmall));
     var visibleTrack=showingSmall?budgetSection.querySelector('.small-line'):mainTrack;
